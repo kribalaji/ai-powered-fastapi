@@ -1,0 +1,70 @@
+
+# Machine Learning Fundamentals
+
+## What is Machine Learning?
+Machine learning is a subset of AI that enables systems to learn and improve 
+from experience without being explicitly programmed.
+
+## Types of Machine Learning
+
+### 1. Supervised Learning
+Learning from labeled training data.
+Examples:
+- Classification: Email spam detection
+- Regression: House price prediction
+
+### 2. Unsupervised Learning
+Finding patterns in unlabeled data.
+Examples:
+- Clustering: Customer segmentation
+- Dimensionality reduction: Feature extraction
+
+### 3. Reinforcement Learning
+Learning through interaction with environment.
+Examples:
+- Game playing (AlphaGo)
+- Robotics control
+- Autonomous driving
+
+## Common Algorithms
+
+### Classification
+- Logistic Regression
+- Decision Trees
+- Random Forest
+- Support Vector Machines
+- Neural Networks
+
+### Regression
+- Linear Regression
+- Polynomial Regression
+- Ridge/Lasso Regression
+
+### Clustering
+- K-Means
+- DBSCAN
+- Hierarchical Clustering
+
+## Model Evaluation
+- Accuracy, Precision, Recall
+- F1 Score
+- ROC-AUC
+- Cross-validation
+- Confusion Matrix
+
+## Tools and Libraries
+- Scikit-learn: General ML
+- TensorFlow: Deep learning
+- PyTorch: Research and production
+- XGBoost: Gradient boosting
+- Keras: High-level neural networks
+
+## Best Practices
+1. Start with simple models
+2. Feature engineering is crucial
+3. Always validate on unseen data
+4. Monitor for overfitting
+5. Document your experiments
+
+## Career Path
+ML Engineers earn $120k-200k with strong demand across industries.
